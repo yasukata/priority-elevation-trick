@@ -756,3 +756,7 @@ We run the same wrk2 command, and the following is the latency output from wrk2.
 We find the 99th percentile latency difference between these two cases: 107 us and 539 us.
 
 This gap comes from the preepmtive scheduling that mitigates the head-of-line blocking issue.
+
+### authors' other project/paper using the priority elevation trick
+
+- In a paper "[Interrupt-Free I/O Event Handling](https://doi.org/10.1145/3828161.3857888)" that appears at ACM Symposium on Cloud Computing 2026 (SoCC 2026), the authors use the priority elevation trick for developing a process scheduling mechanism : https://github.com/sslab-keio/bpoll
